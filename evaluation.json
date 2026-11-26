@@ -1,0 +1,40 @@
+
+[
+  {
+    "question": "What are the primary components of an automobile?",
+    "relevant_chunks": [
+      "sample.pdf::4::0",
+      "sample.pdf::4::1"
+    ]
+  },
+  {
+    "question": "What is the function of a car engine?",
+    "relevant_chunks": [
+      "sample.pdf::4::0"
+    ]
+  },
+  {
+    "question": "What is the purpose of a transmission in a car?",
+    "relevant_chunks": [
+      "sample.pdf::4::0",
+      "sample.pdf::4::1"
+    ]
+  },
+  {
+    "question": "What is preventive maintenance?",
+    "relevant_chunks": [
+      "sample.pdf::9::0"
+    ]
+  },
+  {
+    "question": "What is OBD-II?",
+    "relevant_chunks": [
+      "sample.pdf::13::0",
+      "sample.pdf::13::1"
+    ]
+  },
+  {
+    "question": "What is the capital of Japan?",
+    "relevant_chunks": []
+  }
+]
