@@ -107,6 +107,6 @@ Course: Generative Artificial Intelligence
 
 Project: Retrieval-Augmented Generation (RAG)
 
-Student: YOUR NAME
+Student: Achraf SM
 
 University: Université Dr Moulay Tahar - Saïda
